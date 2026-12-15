@@ -31,8 +31,20 @@
   sprite: /Textures/Structures/Power/apc.rsi/static.png
   mode: ConstructObject
   prototype: APCBasic
+  constructionRecipe: APC
   cost: 5
   delay: 2
-  collisionMask: FullTileMask
   rotation: User
+  fx: EffectRCDConstruct2
+  
+- type: rcd
+  id: LargeAPC
+  category: Electrical
+  sprite: /Textures/_Mono/Structures/Power/Distributors/largeapc.rsi/base.png
+  mode: ConstructObject
+  prototype: LargeAPC
+  cost: 10
+  delay: 4
+  collisionMask: FullTileMask
+  rotation: Fixed
   fx: EffectRCDConstruct2
