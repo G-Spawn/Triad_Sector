@@ -393,6 +393,8 @@
     - PlatingHalfTiltUpper
     - PlatingHalfTiltUpperAlt
     - Lattice # Triad
+    - WallShuttle #Triad
+    - APCBasic # Triad
     - LatticeDiagonal
     - LatticeHalf
     - LatticeWedge
