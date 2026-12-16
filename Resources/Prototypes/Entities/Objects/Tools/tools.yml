@@ -387,7 +387,6 @@
     - SMES
     - Substation
     - APCBasic # Triad
-    - LargeAPC # Triad
     - PlatingHalfTiltLower
     - PlatingHalfTiltLowerAlt
     - PlatingDiagonal
