@@ -12,14 +12,14 @@
   rules:
     - CanBuildOnEmptyTile
   fx: EffectRCDConstruct1
-  
+
 - type: rcd
   id: WallShuttle
   category: WallsAndFlooring
-  sprite: /Textures/Structures/Walls/shuttle.rsi/full.png
+  sprite: /Textures/_Triad/Interface/Radial/RCD/shuttle_wall.png
   mode: ConstructObject
   prototype: WallShuttle
-  cost: 4
+  cost: 6
   delay: 2
   collisionMask: Impassable
   fx: EffectRCDConstruct2
@@ -28,11 +28,11 @@
 - type: rcd
   id: APCBasic
   category: Electrical
-  sprite: /Textures/Structures/Power/apc.rsi/static.png
+  sprite: /Textures/_Triad/Interface/Radial/RCD/apc.png
   mode: ConstructObject
   prototype: APCBasic
   constructionRecipe: APC
-  cost: 5
+  cost: 12
   delay: 2
   rotation: User
   fx: EffectRCDConstruct2
